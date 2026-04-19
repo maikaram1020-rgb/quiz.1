@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>اختبار الطلاب</title>
+<link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<div class="card" id="startPage">
+    <h2>📚 تسجيل الطالب</h2>
+    <input type="text" id="name" placeholder="اسم الطالب">
+    <input type="text" id="class" placeholder="الفصل">
+    <button onclick="startQuiz()">ابدأ الاختبار</button>
+</div>
+
+<div class="card hidden" id="quizPage">
+    <h2 id="questionTitle"></h2>
+    <div id="answers"></div>
+    <button onclick="nextQuestion()">التالي</button>
+</div>
+
+<div class="card hidden" id="resultPage">
+    <h2>📊 النتيجة</h2>
+    <p id="finalResult"></p>
+    <div id="review"></div>
+</div>
+
+<script src="script2.js"></script>
+</body>
+</html>
